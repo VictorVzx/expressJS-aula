@@ -1,6 +1,6 @@
 module.exports = {
     dialect: 'postgres',
-    host: 'locahost',
+    host: 'localhost',
     port: 5432,
     database: 'aula',
     username: 'postgres',
