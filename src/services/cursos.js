@@ -11,6 +11,7 @@ class CursoService {
 
     async adicionar(cursoDTO){
         // Verifica se já existe um curso com o mesmo nome.
+        console.log("CursoDTO:", cursoDTO)
         const curso  = await this.curso.findOne({
             where: {
                 nome: cursoDTO.nome
